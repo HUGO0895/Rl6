@@ -139,4 +139,4 @@ Fornecer uma interface simples e intuitiva para realizar cálculos matemáticos 
 - Números inválidos → NaN (Not a Number)
 - Parâmetros insuficientes → undefined
 
-## 💻 Exemplo de Sessão
+
